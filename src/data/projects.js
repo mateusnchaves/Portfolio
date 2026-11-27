@@ -38,7 +38,7 @@ export const projects = [
       width: 1426,
       height: 891,
     },
-  },git add .
+  },
   {
     id: 'smartvagas',
     title: 'Smart Vagas',
