@@ -1,7 +1,7 @@
 import { todo } from '../lib/todo.js';
 
 export const projects = [
-   {
+  {
     id: 'finora',
     title: 'Finora',
     featured: true,
@@ -38,8 +38,8 @@ export const projects = [
       width: 1426,
       height: 891,
     },
-  },
-{
+  },git add .
+  {
     id: 'smartvagas',
     title: 'Smart Vagas',
     featured: false,

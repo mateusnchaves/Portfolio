@@ -11,8 +11,8 @@ export const capabilities = [
   {
     title: 'Automation',
     description: 'Automação de processos e tarefas repetitivas, para reduzir trabalho manual e erros de preenchimento.',
-    evidence: 'Automação em Python e extensão de navegador para o sistema Service (Telecontrol); formação básica em Power Apps.',
-    tools: ['Python', 'Extensões de navegador'],
+    evidence: 'Duas extensões de navegador na Imbera Brasil, que automatizam a devolução de NFs a partir de planilha e o lançamento em lote de XMLs no Service (Telecontrol); formação básica em Power Apps.',
+    tools: ['JavaScript', 'Chrome Extensions (MV3)'],
   },
   {
     title: 'Data',

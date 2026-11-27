@@ -26,6 +26,7 @@ export const ui = {
   appliedIn: 'Aplicado em',
   figure: 'Fig.',
   screenshotPending: 'Screenshot do projeto',
+  internalTool: 'Ferramenta interna',
   newTab: '(abre em nova aba)',
 };
 

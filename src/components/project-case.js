@@ -14,8 +14,26 @@ function mediaLink(project, content) {
   return html`<a class="media__link" href="${href}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="${label}: ${project.title} ${ui.newTab}" data-cursor-label="${label}">${content}</a>`;
 }
 
+/** Ferramentas internas não têm print público: o quadro mostra o fluxo em passos. */
+const flowPanel = ({ label, steps, end }) => html`
+  <div class="media__flow">
+    <p class="media__flow-label meta">${label}</p>
+    <ol class="media__flow-steps">
+      ${steps.map((step, i) => html`<li style="--i: ${i}"><span class="meta">${pad(i + 1)}</span>${step}</li>`)}
+    </ol>
+    <p class="media__flow-end meta" style="--i: ${steps.length}">→ ${end}</p>
+  </div>`;
+
 function media(project, number) {
-  const caption = html`<figcaption class="meta">${ui.figure} ${number} — ${project.title}</figcaption>`;
+  const caption = html`<figcaption class="meta">${ui.figure} ${number} — ${project.title}${project.flow ? ` · ${ui.internalTool}` : ''}</figcaption>`;
+
+  if (project.flow) {
+    return html`
+      <figure class="case__media media">
+        <div class="media__frame media__frame--flow">${flowPanel(project.flow)}</div>
+        ${caption}
+      </figure>`;
+  }
 
   if (project.image) {
     const { src, alt, width = projectImage.width, height = projectImage.height } = project.image;

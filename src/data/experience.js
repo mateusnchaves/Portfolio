@@ -8,15 +8,18 @@ export const experience = [
         end: null,
         highlights: [
           'Dashboard web para monitorar o processo de devoluções, com importação de CSV, filtros, indicadores e gráficos.',
-          'Automação em Python e extensão de navegador para preencher as devoluções de notas fiscais no sistema Service (Telecontrol), com validação dos itens.',
+          'Extensão de navegador que automatiza a devolução de notas fiscais no Service (Telecontrol): lê a planilha de devolução, valida cada item e grava nota por nota, com relatório no final.',
+          'Extensão que lança em lote os XMLs de notas fiscais de entrada (mais de 117 notas que eram lançadas uma a uma), hoje usada pela equipe da área.',
           'Planilhas operacionais e fórmulas em Excel para cálculos, conferências e acompanhamento do processo.',
         ],
-        skills: ['HTML', 'CSS', 'JavaScript', 'Python', 'Excel', 'Service / Telecontrol'],
+        skills: ['HTML', 'CSS', 'JavaScript', 'Chrome Extensions (MV3)', 'Excel', 'Service / Telecontrol'],
         // Trechos do texto ligados a cada tecnologia, além do próprio nome (passe o mouse numa tag no site).
         aliases: {
           HTML: ['Dashboard web'],
           CSS: ['Dashboard web'],
-          JavaScript: ['Dashboard web', 'extensão de navegador'],
+          JavaScript: ['Dashboard web', 'Extensão'],
+          'Chrome Extensions (MV3)': ['Extensão'],
+          Excel: ['planilha de devolução'],
         },
       },
       {
